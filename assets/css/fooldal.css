@@ -1,0 +1,58 @@
+
+.hatter {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+}
+
+body {
+    position: relative;
+    min-height: 100vh;
+}
+
+nav {
+    height: 90px;
+}
+
+.nav-link {
+    color: #4DDBE2;
+    font-size: 32px;
+}
+
+.nav-link:hover {
+    color: white;
+}
+
+.aktiv {
+    color: white;
+    font-weight: bolder;
+}
+
+.card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(500px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.card-text {
+    font-size: 32px;
+    color: #4DDBE2;
+}
+
+.btn-primary {
+    font-size: 32px;
+    border-radius: 80px;
+    background-color: #4DDBE2;
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 2.5rem;
+    background-color: #146F6D;
+}

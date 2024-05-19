@@ -1,10 +1,88 @@
 <!DOCTYPE html>
 <html lang="hu">
-  <head>
-    <title>YPFAS-s Főoldal vagy valami</title>
-  </head>
-  <body>
-    <h1>Helo</h1>
-    <p>igen, ennyi az oldal</p>
-  </body>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YPFAS-s Főoldal</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./assets/css/fooldal.css">
+</head>
+
+<body>
+  <video autoplay loop muted plays-inline class="hatter">
+    <source src="./assets/videok/hatter_video.mp4" type="video/mp4">
+  </video>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand col-1" href="#">
+        <picture>
+          <source media="(min-width:650px)" srcset="./assets/kepek/logo.webp">
+          <img src="./assets/kepek/logo.webp" alt="Logó" style="width:100%;">
+        </picture>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link aktiv" aria-current="page" href="#">Fő oldal</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Filmek</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Sorozatok</a>
+          </li>
+        </ul>
+        <!--Itt kezdődik a navbar jobb oldalra igazított része-->
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 profile-menu">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              
+                <svg xmlns="http://www.w3.org/2000/svg" width="16.66%" height="auto" fill="currentColor"
+                  class="bi bi-person-fill" viewBox="0 0 16 16">
+                  <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                </svg>
+             
+              <!-- You can also use icon as follows: -->
+              <!--  <i class="fas fa-user"></i> -->
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#"><i class="fas fa-sliders-h fa-fw"></i> Account</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fas fa-cog fa-fw"></i> Settings</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#"><i class="fas fa-sign-out-alt fa-fw"></i> Log Out</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main class="row col-sm-12 p-1">
+    <span class="col-1"></span>
+    <div class="card col-sm-4">
+      <div class="card-body">
+        <p class="card-text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ligula quam, sollicitudin ornare tempus sed, tempus quis urna. Nunc sodales porta nulla, vel rutrum velit sollicitudin ac. Proin id tortor in nunc placerat fringilla. Nam mi lacus, rhoncus non porttitor vitae, mattis vitae justo. Sed finibus dapibus eros, et tristique elit elementum in. Ut non sollicitudin mi, non aliquam est. Aliquam porta urna urna.
+        </p>
+        <a href="#" class="btn btn-primary col-6">-----------</a>
+      </div>
+    </div>
+    <span class="col-7"></span>
+  </main>
+  <footer>
+
+  </footer>
+  <script src="./assets/js/bootstrap.bundle.min.js"></script>
+</body>
+
 </html>
