@@ -82,7 +82,6 @@ nav {
 }
 
 footer {
-    margin-top: 15% !important;
     width: 100%;
     background-color: rgba(20,111,109,0.5);
 }
@@ -107,9 +106,6 @@ footer {
         font-size: 20px;
     }
 
-    footer {
-        margin-top: 40% !important;
-    }
 }
 
 @media (max-width:992px) {
