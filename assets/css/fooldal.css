@@ -122,3 +122,8 @@ footer {
         text-align: left;
     }
 }
+.card-title{
+    font-size: xx-large;
+    text-align: center;
+    color: #3dadb3;
+}
