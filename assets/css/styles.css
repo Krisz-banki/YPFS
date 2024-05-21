@@ -3,17 +3,21 @@
     color: aqua;
     font-size: larger;
 }
+
 .footerLink:hover {
     color: white;
 }
+
 .footerTitle{
     font-size: x-large;
     color:#4DDBE2;
 }
+
 footer {
     width: 100%;
     background-color: rgba(20,111,109,0.5);
 }
+
 body,html {
     margin: 0;
     padding: 0;
@@ -55,6 +59,7 @@ svg.bi-person-fill{
 .dropdown-item:hover {
     background-color: #3dadb3;
 }
+
 .hatter-doboz {
     position: fixed;
     top: 0;
@@ -79,6 +84,7 @@ svg.bi-person-fill{
     padding: 0px;
     height: 110%;
 }
+
 @media (max-width:992px) {
     svg {
         width: 50px;
