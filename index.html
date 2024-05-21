@@ -5,10 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>YPFSs Főoldal</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
-    integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./assets/css/styles.css">
   <link rel="stylesheet" href="./assets/css/fooldal.css">
 </head>
 
@@ -34,7 +32,7 @@
               </picture>
             </a>
             <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="#">Főoldal</a>
+              <a class="nav-link" aria-current="page" href="index.html">Főoldal</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="films.html">Filmek</a>
@@ -83,7 +81,7 @@
         </span>
         <div class="card col-sm-10 col-lg-4 col-md-7 ms-md-5">
           <div class="card-title">
-            A fejlesztők ajánlása:
+            A fejlesztők ajánlata (Nem ajánlása! Nyelvtan!):
           </div>
           <div class="card-body text-center">
             <img src="./assets/images/csendesej_image.png" title="A csendes éj" alt="A csendes éj" class="col-10">
@@ -177,5 +175,23 @@
   </section>
   <script src="./assets/js/bootstrap.bundle.min.js"></script>
 </body>
+    <script src="https://www.gstatic.com/firebasejs/10.12.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.1/firebase-auth-compat.js"></script>
+<script>
+  
+  // Gaming moment
+  const firebaseConfig = {
+    apiKey: "AIzaSyD0MSwnxQj6lLY0ShZD_8-D-Kdv8hsrZpk",
+    authDomain: "gmkprojekt2024.firebaseapp.com",
+    projectId: "gmkprojekt2024",
+    storageBucket: "gmkprojekt2024.appspot.com",
+    messagingSenderId: "1085577400828",
+    appId: "1:1085577400828:web:ee34a2cf0200b14bba2279"
+  };
+
+  // Initialize Firebase
+  const app = firebase.initializeApp(firebaseConfig);
+</script>
 
 </html>
