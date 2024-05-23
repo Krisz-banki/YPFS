@@ -85,6 +85,10 @@ svg.bi-person-fill{
     height: 110%;
 }
 
+.cursor-pointer {
+    cursor: pointer;
+}
+
 @media (max-width:992px) {
     svg {
         width: 50px;

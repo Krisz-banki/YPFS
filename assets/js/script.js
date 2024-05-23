@@ -15,13 +15,17 @@ const firebaseConfig = {
   }).catch((err) => {
     console.log("Hihihhá: "+err);
   });*/
-  auth.signInWithEmailAndPassword("asd@asdmail.asd", "valamivalamivalamI321");
+  //auth.signInWithEmailAndPassword("asd@asdmail.asd", "valamivalamivalamI321");
   auth.onAuthStateChanged((user) => {
   if (user) {
     var uid = user.uid;
     console.log(user);
-    auth.signOut();
+    //auth.signOut();
   } else {
     console.log("nem");
   }
+});
+
+document.querySelector(".log-out").addEventListener("click", function () {
+  auth.signOut();
 });

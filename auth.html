@@ -15,7 +15,7 @@
 
 <body>
   <section class="hatter-doboz">
-    <video autoplay loop muted plays-inline class="hatter">
+    <video autoplay loop muted class="hatter">
       <source src="./assets/videos/background_video.mp4" type="video/mp4">
     </video>
   </section>
@@ -66,6 +66,43 @@
       </div>
     </nav>
     <main>
+
+      <form class="bg-info-subtle login">
+        <div class="form-group">
+          <label for="email-login" class="form-label">E-mail</label>
+          <input type="email" required id="email-login" name="email-login" class="form-control">
+        </div>
+        <div class="form-group">
+          <label for="password-login">Jelszó</label>
+          <input type="password" required name="password-login" id="password-login" class="form-control">
+        </div>
+        <p class="text-danger error-login"></p>
+        <button type="submit" class="btn btn-primary">Bejelentkezés</button>
+        <p>Még nincs fiókod? Regisztrálj <span class="text-primary cursor-pointer to-register">itt</span>.</p>
+      </form>
+
+      <form class="bg-info-subtle register d-none">
+        <div class="form-group">
+          <label for="email" class="form-label">E-mail</label>
+          <input type="email" required id="email" name="email" class="form-control">
+        </div>
+        <div class="form-group">
+          <label for="username" class="form-label">Felhasználónév</label>
+          <input type="text" required id="username" name="username" class="form-control">
+        </div>
+        <div class="form-group">
+          <label for="password">Jelszó</label>
+          <input type="password" required name="password" id="password" class="form-control">
+        </div>
+        <div class="form-group">
+          <label for="password-repeat">Jelszó újra</label>
+          <input type="password" required name="password-repeat" id="password-repeat" class="form-control">
+        </div>
+        <p class="text-danger error-register"></p>
+        <button type="submit" class="btn btn-primary">Regisztráció</button>
+        <p>Van már fiókod? Jelentkezz be <span class="text-primary cursor-pointer to-login">itt</span>.</p>
+      </form>
+
     </main>
     <footer class="row p-1">
       <section class="col-md-4 text-center">
@@ -96,7 +133,15 @@
       </section>
     </footer>
   </section>
+  <script src="https://www.gstatic.com/firebasejs/10.12.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.1/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.1/firebase-auth-compat.js"></script>
   <script src="./assets/js/bootstrap.bundle.min.js"></script>
+  <script src="./assets/js/film.js"></script>
+  <script src="./assets/js/serie.js"></script>
+  <script src="./assets/js/review.js"></script>
+  <script src="./assets/js/script.js"></script>
+  <script src="./assets/js/auth.js"></script>
 </body>
 
 </html>
