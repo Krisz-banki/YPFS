@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="./assets/css/styles.css">
   <link rel="stylesheet" href="./assets/css/fooldal.css">
+  <link rel="stylesheet" href="./assets/css/auth.css">
 </head>
 
 <body>
@@ -97,6 +98,21 @@
         <div class="form-group">
           <label for="password-repeat">Jelszó újra</label>
           <input type="password" required name="password-repeat" id="password-repeat" class="form-control">
+        </div>
+        
+        <div class="captcha-checkbox-container">
+          <input type="checkbox" class="captcha-checkbox" required>
+          <p>Nem vagyok robot</p>
+          <img src="./assets/images/captcha_icon.png">
+        </div>
+        <div class="captcha-container d-none">
+          <div class="captcha-header">
+              <p>Válassza ki az összes olyan képet, amelyen</p>
+              <h3></h3>
+          </div>
+          <div class="captcha-body">
+          </div>
+          <button type="button" class="btn btn-secondary captcha-btn" onclick="checkCaptcha();">Ellenőrzés</button>
         </div>
         <p class="text-danger error-register"></p>
         <button type="submit" class="btn btn-primary">Regisztráció</button>

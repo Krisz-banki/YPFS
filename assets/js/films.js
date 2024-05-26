@@ -24,9 +24,8 @@ function updateFilms(films) {
                 <div class="col-md-8">
                     <div class="card-body">
                         <h5 class="card-title">${films[i].getTitle()}</h5>
-                        <p class="card-text">Ez egy ${films[i].getClassification()} (klasszifikációjú film), ami ${films[i].getAgeLimit()} éven aluliaknak nem ajánlott. A film hossza ${films[i].getDuration()} perc. Amúgy az adatbázisban nincs semmilyen leírás mező vagy ilyesmi. ¯\\_(ツ)_/¯</p>
-                        <p class="card-text"><small class="text-light">Last updated 3 mins
-                                ago (ilyen mező sincs az adatbázisban)</small></p>
+                        <p class="card-text">Ez egy ${films[i].getClassification()} (klasszifikációjú film), ami ${films[i].getAgeLimit()} éven aluliaknak nem ajánlott. Amúgy az adatbázisban nincs semmilyen leírás mező vagy ilyesmi. ¯\\_(ツ)_/¯</p>
+                        <p class="card-text"><small class="text-light">${films[i].getDuration()} perc</small></p>
                     </div>
                 </div>
             </div>

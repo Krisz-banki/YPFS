@@ -1,0 +1,78 @@
+.captcha-container {
+    border: 0.5px solid rgb(204, 204, 204);
+    width: 30%;
+    padding: 10px;
+    margin: 30px;
+    box-shadow: 1px 1px 5px rgb(160, 160, 160);
+    background-color: white;
+}
+
+.captcha-header {
+    background-color: dodgerblue;
+    color: white;
+    padding: 20px;
+}
+
+.captcha-header h3 {
+    font-weight: bold;
+}
+
+.captcha-header p {
+    margin-bottom: 0px;
+}
+
+.captcha-btn {
+    margin: 20px;
+}
+
+.captcha-body {
+    display: grid;
+    grid-template-columns: repeat(3, 3fr);
+    grid-template-rows: repeat(3, 3fr);
+    row-gap: 1%;
+    column-gap: 1%;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.captcha-body img {
+    display: block;
+    width: 100%;
+    transition-duration: 0.2s;
+}
+.captcha-checkbox-container {
+    background-color: white;
+    margin: 30px;
+    width: 300px;
+    border: 1px solid rgb(204, 204, 204);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    box-shadow: 1px 1px 5px rgb(160, 160, 160);
+}
+.captcha-checkbox {
+    width: 30px;
+    height: 30px;
+    border: 2px solid rgb(177, 177, 177);
+    margin-right: 10px;
+}
+.captcha-checkbox-container p {
+    margin: 0px;
+    font-weight: 450;
+}
+.captcha-checkbox-container img {
+    margin-left: 30px;
+    width: 20%;
+}
+
+@media (max-width:1260px) {
+    .captcha-container {
+        width: 60%;
+    }
+}
+
+@media (max-width:800px) {
+    .captcha-container {
+        width: 90%;
+    }
+}
