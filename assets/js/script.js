@@ -9,13 +9,9 @@ const firebaseConfig = {
 
   // Initialize Firebase
   const app = firebase.initializeApp(firebaseConfig);
-  const auth = firebase.auth();/*
-  auth.createUserWithEmailAndPassword("asd@asdmail.asd", "valamivalamivalamI321").then((result) => {
-    console.log("nice");
-  }).catch((err) => {
-    console.log("Hihihhá: "+err);
-  });*/
-  //auth.signInWithEmailAndPassword("asd@asdmail.asd", "valamivalamivalamI321");
+  const auth = firebase.auth();
+  const firestore = firebase.firestore(app);
+
   auth.onAuthStateChanged((user) => {
   if (user) {
     var uid = user.uid;
