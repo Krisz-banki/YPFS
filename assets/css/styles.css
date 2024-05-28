@@ -1,4 +1,4 @@
-.footerLink{
+.footerLink {
     text-decoration: none;
     color: aqua;
     font-size: larger;
@@ -8,17 +8,18 @@
     color: white;
 }
 
-.footerTitle{
+.footerTitle {
     font-size: x-large;
-    color:#4DDBE2;
+    color: #4DDBE2;
 }
 
 footer {
     width: 100%;
-    background-color: rgba(20,111,109,0.5);
+    background-color: rgba(20, 111, 109, 0.5);
 }
 
-body,html {
+body,
+html {
     margin: 0;
     padding: 0;
     height: 110%;
@@ -47,7 +48,7 @@ nav {
     border: #30bfc4 1px solid;
 }
 
-svg.bi-person-fill{
+svg.bi-person-fill {
     background-color: rgba(0, 255, 255, 0.35);
     border-radius: 100%;
 }
@@ -78,7 +79,7 @@ svg.bi-person-fill{
     object-fit: cover;
 }
 
-.oldalTartalma{
+.oldalTartalma {
     position: relative;
     z-index: 1;
     padding: 0px;

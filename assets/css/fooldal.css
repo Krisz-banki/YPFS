@@ -19,10 +19,6 @@
 }
 
 
-.row{
-    --bs-gutter-x: 0rem !important;
-}
-
 
 @media (max-width:650px) {
     .card-text, .card-body a {
@@ -34,8 +30,4 @@
     font-size: xx-large;
     text-align: center;
     color: #3dadb3;
-}
-
-.content {
-    justify-content: space-evenly;
 }
