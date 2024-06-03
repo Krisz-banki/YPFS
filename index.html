@@ -5,12 +5,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>YPFS Főoldal</title>
+  <link rel="icon" type="image/x-icon" href="./assets/favicon/favicon.ico">
   <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="./assets/css/styles.css">
   <link rel="stylesheet" href="./assets/css/fooldal.css">
 </head>
 
-<body>
+<body onload="featuredFilmsSeries();">
   <main class="oldalTartalma d-flex flex-column">
     <header class="mb-5">
       <nav class="navbar navbar-expand-lg">
@@ -50,7 +51,8 @@
                   </svg>
                 </a>
                 <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                  <li><a class="dropdown-item" href="profile.html"><i class="fas fa-sliders-h fa-fw"></i> Profil</a>
+                  <li><a class="dropdown-item profile-link" href="profile.html"><i class="fas fa-sliders-h fa-fw"></i>
+                      Profil</a>
                   </li>
                   <li>
                     <hr class="dropdown-divider">
@@ -104,16 +106,16 @@
     </div>
     <footer class="container-fluid mt-auto">
       <div class="row p-1">
-        <div class="col-md-4 text-center">
-          <img src="assets/favicon/logo.webp" alt="YPFS ikon" title="YPFS ikon" class="w-25">
+        <div class="col-12 col-lg-9 col-xxl-4 mx-auto text-center">
+          <img src="assets/favicon/logo.webp" alt="YPFS ikon" title="YPFS ikon" class="col-3">
         </div>
-        <div class="col-md-4 text-center">
+        <div class="col-12 col-lg-9 col-xxl-4 mx-auto text-center">
           <h6 class="footerTitle mt-2">Tartalom</h6>
           <a href='index.html' title="Főoldal" class="footerLink">Főoldal</a><br>
           <a href="films.html" title="Filmek" class="footerLink">Filmek</a><br>
           <a href="series.html" title="Sorozatok" class="footerLink">Sorozatok</a><br>
         </div>
-        <div class="col-md-4 text-center">
+        <div class="col-12 col-lg-9 col-xxl-4 mx-auto text-center">
           <a href="https://www.facebook.com/?locale=hu_HU"><svg xmlns="http://www.w3.org/2000/svg" width="64"
               height="64" fill="#4DDBE2" class="bi bi-facebook" viewBox="0 0 16 16">
               <path

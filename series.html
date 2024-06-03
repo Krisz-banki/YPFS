@@ -5,12 +5,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>YPFS Sorozatok</title>
+  <link rel="icon" type="image/x-icon" href="./assets/favicon/favicon.ico">
   <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="./assets/css/styles.css">
   <link rel="stylesheet" href="./assets/css/series.css">
 </head>
 
-<body>
+<body onload="seriesOnSnapshot();">
   <main class="oldalTartalma d-flex flex-column">
     <header class="mb-5">
       <nav class="navbar navbar-expand-lg">
@@ -50,7 +51,8 @@
                   </svg>
                 </a>
                 <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                  <li><a class="dropdown-item" href="profile.html"><i class="fas fa-sliders-h fa-fw"></i> Profil</a>
+                  <li><a class="dropdown-item  profile-link" href="profile.html"><i class="fas fa-sliders-h fa-fw"></i>
+                      Profil</a>
                   </li>
                   <li>
                     <hr class="dropdown-divider">
@@ -66,29 +68,36 @@
       </nav>
     </header>
     <div class="container-fluid p-0 mb-5">
-      <div class="row mb-5 card p-5 col-12 col-lg-9 col-xxl-8 mx-auto szuro d-flex justify-content-center flex-column flex-lg-column flex-xxl-row">
+      <div
+        class="row mb-5 card p-5 col-12 col-lg-9 col-xxl-8 mx-auto szuro d-flex justify-content-center flex-column flex-lg-column flex-xxl-row">
         <h2 class="mainTitle col-4 text-center mx-auto">
           Sorozatok
         </h2>
-        <form class="row col-8 d-flex justify-content-center flex-column flex-lg-column flex-xxl-row mx-auto">
+        <form class="row col-8 d-flex justify-content-center flex-column flex-lg-column flex-xxl-row mx-auto"
+          onsubmit="filterSeries(event);">
           <div class="col-10 col-lg-8 col-xxl-5 mx-auto mb-3">
-            <select class="form-select" aria-label="Large select example">
-              <option selected>Műfajok (zsanérok)</option>
-              <option value="comedy">Komédia</option>
-              <option value="fantasy">Fantázia</option>
-              <option value="action">Akció</option>
+            <select class="form-select mufaj" aria-label="Large select example">
+              <option value="none" selected>Műfajok (zsanérok)</option>
+              <option value="komédia">Komédia</option>
+              <option value="fantázia">Fantázia</option>
+              <option value="akció">Akció</option>
               <option value="horror">Horror</option>
               <option value="thriller">Thriller</option>
-              <option value="animated">Animáció</option>
-              <option value="fiction">Fikció/Fiktív</option>
+              <option value="animált">Animált</option>
+              <option value="fikció">Fikció/Fiktív</option>
               <option value="sci-fi">Sci-fi</option>
+              <option value="dokumentum">Dokumentum</option>
             </select>
           </div>
-          <div class="col-10 col-lg-8 col-xxl-5 mx-auto">
-            <input type="number" class="form-control" id="validationCustom03" min="3" max="18" placeholder="Korhatár">
+          <div class="col-10 col-lg-8 col-xxl-5 mx-auto mb-3">
+            <input type="number" class="form-control korhatar" id="validationCustom03" min="3" max="18"
+              placeholder="Korhatár">
             <div class="invalid-feedback">
               A megadott érték nem elfogadható
             </div>
+          </div>
+          <div class="col-10 col-lg-8 col-xxl-4 mx-auto">
+            <button class="btn btn-primary col-12" type="submit">Szűrés</button>
           </div>
         </form>
       </div>
@@ -96,18 +105,18 @@
 
       </div>
     </div>
-    <footer class="container-fluid mx-auto">
+    <footer class="container-fluid mt-auto">
       <div class="row p-1">
-        <div class="col-md-4 text-center">
-          <img src="assets/favicon/logo.webp" alt="YPFS ikon" title="YPFS ikon" class="w-25">
+        <div class="col-12 col-lg-9 col-xxl-4 mx-auto text-center">
+          <img src="assets/favicon/logo.webp" alt="YPFS ikon" title="YPFS ikon" class="col-3">
         </div>
-        <div class="col-md-4 text-center">
+        <div class="col-12 col-lg-9 col-xxl-4 mx-auto text-center">
           <h6 class="footerTitle mt-2">Tartalom</h6>
           <a href='index.html' title="Főoldal" class="footerLink">Főoldal</a><br>
           <a href="films.html" title="Filmek" class="footerLink">Filmek</a><br>
           <a href="series.html" title="Sorozatok" class="footerLink">Sorozatok</a><br>
         </div>
-        <div class="col-md-4 text-center">
+        <div class="col-12 col-lg-9 col-xxl-4 mx-auto text-center">
           <a href="https://www.facebook.com/?locale=hu_HU"><svg xmlns="http://www.w3.org/2000/svg" width="64"
               height="64" fill="#4DDBE2" class="bi bi-facebook" viewBox="0 0 16 16">
               <path
@@ -140,7 +149,6 @@
   <script src="./assets/js/review.js"></script>
   <script src="./assets/js/script.js"></script>
   <script src="./assets/js/filmSerieFunctions.js"></script>
-  <script src="./assets/js/series.js"></script>
 </body>
 
 </html>

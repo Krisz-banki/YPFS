@@ -1,6 +1,4 @@
-auth.onAuthStateChanged((user) => {
-    if(user) window.location.replace("profile.html");
-});
+if(auth.currentUser) window.location.replace("profile.html");
 
 let loginForm = document.querySelector("form.login");
 let registerForm = document.querySelector("form.register");
@@ -20,6 +18,7 @@ loginForm.addEventListener("submit", function (event) {
     error.innerHTML = "";
     auth.signInWithEmailAndPassword(document.querySelector("#email-login").value, document.querySelector("#password-login").value).then((result)=> {
         console.log("login: "+result);
+        window.location.replace("profile.html");
     }).catch((err) => {
         error.innerHTML = "Helytelen e-mail vagy jelszó!";
     });
@@ -30,8 +29,12 @@ registerForm.addEventListener("submit", function (event) {
     let error = document.querySelector(".error-register");
     error.innerHTML = "";
     let password = document.querySelector("#password").value;
+    if(password.length<6) {
+        error.innerHTML = "A jelszónak legalább 6 karakterből kell állnia!";
+        return;
+    }
     if(password!=document.querySelector("#password-repeat").value) {
-        error.innerHTML = "Nem egyezik a megadott jelszó!";
+        error.innerHTML = "Nem egyezik a két megadott jelszó!";
         return;
     }
     if(!document.querySelector(".captcha-checkbox").checked) {
@@ -42,7 +45,9 @@ registerForm.addEventListener("submit", function (event) {
         const user = auth.currentUser;
         user.updateProfile({
             displayName: document.querySelector("#username").value
-        })
+        }).then((res) =>{
+            window.location.replace("profile.html");
+        });
     }).catch((err) => {
         error.innerHTML = "Ez az e-mail már használatban van!";
         console.log("error: "+err);

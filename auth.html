@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>YPFS autentikáció</title>
+  <link rel="icon" type="image/x-icon" href="./assets/favicon/favicon.ico">
   <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="./assets/css/styles.css">
   <link rel="stylesheet" href="./assets/css/auth.css">
@@ -15,18 +16,19 @@
     <header class="mb-5">
       <nav class="navbar navbar-expand-lg">
         <div class="container-fluid">
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
-            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
           </button>
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav ms-5 mb-2 mb-lg-0">
               <li class="nav-item col-1 me-5">
                 <a class="navbar-brand col-1 ms-5" href="index.html">
-                    <picture>
-                        <source media="(min-width:750px)" srcset="./assets/favicon/logo.webp">
-                        <img src="./assets/favicon/logo.webp" alt="Logó" class="w-100">
-                    </picture>
+                  <picture>
+                    <source media="(min-width:750px)" srcset="./assets/favicon/logo.webp">
+                    <img src="./assets/favicon/logo.webp" alt="Logó" class="w-100">
+                  </picture>
                 </a>
               </li>
               <li class="nav-item">
@@ -43,40 +45,41 @@
         </div>
       </nav>
     </header>
-    <div class="container-fluid">
+    <div class="container-fluid mb-5">
       <div class="row">
         <form class="card login col-12 col-lg-9 col-xxl-4 mx-auto p-5">
-          <div class="form-group">
+          <div class="form-group mb-3">
             <label for="email-login" class="form-label card-text">E-mail</label>
             <input type="email" required id="email-login" name="email-login" class="form-control">
           </div>
-          <div class="form-group">
+          <div class="form-group mb-3">
             <label for="password-login" class="card-text">Jelszó</label>
             <input type="password" required name="password-login" id="password-login" class="form-control">
           </div>
           <p class="text-danger error-login"></p>
-          <button type="submit" class="btn btn-primary">Bejelentkezés</button>
-          <p class="card-text">Még nincs fiókod? Regisztrálj <span class="text-primary cursor-pointer to-register">itt</span>.</p>
+          <button type="submit" class="btn btn-primary mb-3">Bejelentkezés</button>
+          <p class="card-text">Még nincs fiókod? Regisztrálj <span
+              class="text-primary cursor-pointer to-register">itt</span>.</p>
         </form>
-  
-        <form class="bg-info-subtle register d-none col-12 col-lg-9 col-xxl-4 mx-auto p-5 border border-info rounded">
-          <div class="form-group">
-            <label for="email" class="form-label">E-mail</label>
+
+        <form class="card register d-none col-12 col-lg-9 col-xxl-4 mx-auto p-5">
+          <div class="form-group mb-3">
+            <label for="email" class="form-label card-text">E-mail</label>
             <input type="email" required id="email" name="email" class="form-control">
           </div>
-          <div class="form-group">
-            <label for="username" class="form-label">Felhasználónév</label>
+          <div class="form-group mb-3">
+            <label for="username" class="form-label card-text">Felhasználónév</label>
             <input type="text" required id="username" name="username" class="form-control">
           </div>
-          <div class="form-group">
-            <label for="password">Jelszó</label>
+          <div class="form-group mb-3">
+            <label for="password" class="card-text">Jelszó</label>
             <input type="password" required name="password" id="password" class="form-control">
           </div>
-          <div class="form-group">
-            <label for="password-repeat">Jelszó újra</label>
+          <div class="form-group mb-3">
+            <label for="password-repeat" class="card-text">Jelszó újra</label>
             <input type="password" required name="password-repeat" id="password-repeat" class="form-control">
           </div>
-          
+
           <div class="captcha-checkbox-container">
             <input type="checkbox" class="captcha-checkbox" required>
             <p>Nem vagyok robot</p>
@@ -84,33 +87,34 @@
           </div>
           <div class="captcha-container d-none">
             <div class="captcha-header">
-                <p>Válassza ki az összes olyan képet, amelyen</p>
-                <h3></h3>
+              <p>Válassza ki az összes olyan képet, amelyen</p>
+              <h3></h3>
             </div>
             <div class="captcha-body">
             </div>
             <button type="button" class="btn btn-secondary captcha-btn" onclick="checkCaptcha();">Ellenőrzés</button>
           </div>
           <p class="text-danger error-register"></p>
-          <button type="submit" class="btn btn-primary">Regisztráció</button>
-          <p>Van már fiókod? Jelentkezz be <span class="text-primary cursor-pointer to-login">itt</span>.</p>
+          <button type="submit" class="btn btn-primary mb-3">Regisztráció</button>
+          <p class="card-text">Van már fiókod? Jelentkezz be <span
+              class="text-primary cursor-pointer to-login">itt</span>.</p>
         </form>
       </div>
     </div>
     <footer class="container-fluid mt-auto">
       <div class="row p-1">
-        <div class="col-md-4 text-center">
-          <img src="assets/favicon/logo.webp" alt="YPFS ikon" title="YPFS ikon" class="w-25">
+        <div class="col-12 col-lg-9 col-xxl-4 mx-auto text-center">
+          <img src="assets/favicon/logo.webp" alt="YPFS ikon" title="YPFS ikon" class="col-3">
         </div>
-        <div class="col-md-4 text-center">
+        <div class="col-12 col-lg-9 col-xxl-4 mx-auto text-center">
           <h6 class="footerTitle mt-2">Tartalom</h6>
           <a href='index.html' title="Főoldal" class="footerLink">Főoldal</a><br>
           <a href="films.html" title="Filmek" class="footerLink">Filmek</a><br>
           <a href="series.html" title="Sorozatok" class="footerLink">Sorozatok</a><br>
         </div>
-        <div class="col-md-4 text-center">
-          <a href="https://www.facebook.com/?locale=hu_HU"><svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"
-              fill="#4DDBE2" class="bi bi-facebook" viewBox="0 0 16 16">
+        <div class="col-12 col-lg-9 col-xxl-4 mx-auto text-center">
+          <a href="https://www.facebook.com/?locale=hu_HU"><svg xmlns="http://www.w3.org/2000/svg" width="64"
+              height="64" fill="#4DDBE2" class="bi bi-facebook" viewBox="0 0 16 16">
               <path
                 d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951" />
             </svg></a>

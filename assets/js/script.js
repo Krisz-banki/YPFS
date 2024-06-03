@@ -14,13 +14,26 @@ let currentUser = auth.currentUser;
 
 auth.onAuthStateChanged((user) => {
   if (user) {
-    var uid = user.uid;
     currentUser = user;
   }
 });
 
 let logOut = document.querySelector(".log-out");
-if (logOut) logOut.addEventListener("click", function () {
-  auth.signOut();
-  location.reload();
-});
+if (logOut) {
+  logOut.addEventListener("click", function () {
+    auth.signOut();
+    location.reload();
+  });
+}
+
+setTimeout(function () {
+  if(logOut) {
+    if(!currentUser) {
+      document.querySelector(".profile-link").remove();
+      document.querySelector(".dropdown-divider").remove();
+      logOut.innerText = "Bejelentkezés";
+      logOut.href = "auth.html";
+    }
+  }
+}, 500)
+

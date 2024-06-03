@@ -81,7 +81,7 @@ class Serie {
                           </svg> ${this.getAgeLimit()}</div>
                         </div>
                         <p class="card-text">${this.getClassification()}</p>
-                        <p class="card-text">${this.getDescription()}</p>
+                        <p class="card-text">${this.getDescription().length>100?this.getDescription().split(" ").slice(0, 20).reduce((acc, val) => acc + " "+val)+"...":this.getDescription()}</p>
                         <div class="d-flex">
                             <p class="card-text"><small class="text-light">Megjelenés: ${this.getReleaseDate()}</small></p>
                             <button class="btn btn-primary ms-5" onclick="getDetails(${this.getId()})">Részletek</button>
@@ -94,7 +94,7 @@ class Serie {
     }
     toReviewString(avg) {
         return `
-        <div class="card mb-3 col-sm-10 mx-auto">
+        <div class="card mb-3 col-sm-12 mx-auto">
             <div class="row g-0">
                 <div class="col-md-4">
                     <img src="./assets/images/${this.getPicture()}" class="img-fluid rounded-start" alt="${this.getTitle()}">
@@ -120,8 +120,9 @@ class Serie {
             </div>
         </div>
         ${auth.currentUser ? `
-        <form class="reviewer bg-success">
-            <input type="number" min="1" max="10" id="rating" name="rating" required><label for="rating">Nem végső</label><br>
+        <form class="reviewer card col-sm-6 mx-auto">
+            <label for="rating card-title">Értékelés:</label>
+            <input type="number" min="1" max="10" id="rating" name="rating" required><br>
             <textarea id="review" name="review" placeholder="Vélemény" required></textarea>
             <button type="submit">Küldés</button>
             <p class="text-danger err"></p>
