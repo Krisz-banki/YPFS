@@ -12,7 +12,7 @@
 
 <body>
     <main class="oldalTartalma d-flex flex-column">
-        <header>
+        <header class="mb-5">
             <nav class="navbar navbar-expand-lg">
                 <div class="container-fluid">
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
@@ -67,13 +67,13 @@
                 </div>
             </nav>
         </header>
-        <main class="container-fluid p-5">
-            <div class="row mb-5 card p-3 col-md-8 mx-auto szuro">
-                <h2 class="mainTitle col text-center">
+        <div class="container-fluid mb-5 p-0">
+            <div class="row mb-5 card p-5 col-12 col-lg-9 col-xxl-8 mx-auto szuro d-flex justify-content-center flex-column flex-lg-column flex-xxl-row">
+                <h2 class="mainTitle col-4 text-center mx-auto">
                     Filmek
                 </h2>
-                <form class="row col">
-                    <div class="col-3 m-1">
+                <form class="row col-8 d-flex flex-column flex-lg-column flex-xxl-row justify-content-center mx-auto">
+                    <div class="col-10 col-lg-8 col-xxl-4 mb-3 mx-auto">
                         <select class="form-select" aria-label="Large select example">
                             <option selected>Műfajok (zsanérok)</option>
                             <option value="comedy">Komédia</option>
@@ -86,14 +86,14 @@
                             <option value="sci-fi">Sci-fi</option>
                         </select>
                     </div>
-                    <div class="col-3 m-1">
+                    <div class="col-10 col-lg-8 col-xxl-4 mb-3 mx-auto">
                         <input type="number" class="form-control" id="validationCustom03" min="3" max="18"
                             placeholder="Korhatár">
                         <div class="invalid-feedback">
                             A megadott érték nem elfogadható
                         </div>
                     </div>
-                    <div class="col-3 m-1">
+                    <div class="col-10 col-lg-8 col-xxl-4 mx-auto">
                         <input type="number" class="form-control" id="validationCustom03" placeholder="Időtartam"
                             max="3000">
                         <div class="invalid-feedback">
@@ -102,11 +102,11 @@
                     </div>
                 </form>
             </div>
-            <div class="row kinalat card p-5 col-md-8  mx-auto">
+            <div class="row kinalat card p-5 col-12 col-lg-9 col-xxl-8 mx-auto">
 
             </div>
-        </main>
-        <footer class="container-fluid mt-auto">
+        </div>
+        <footer class="container-fluid mx-auto">
             <div class="row p-1">
                 <div class="col-md-4 text-center">
                     <img src="assets/favicon/logo.webp" alt="YPFS ikon" title="YPFS ikon" class="w-25">

@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>YPFS Sorozatok</title>
+  <title>YPFS autentikáció</title>
   <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="./assets/css/styles.css">
   <link rel="stylesheet" href="./assets/css/auth.css">
@@ -12,70 +12,54 @@
 
 <body>
   <main class="oldalTartalma d-flex flex-column">
-    <nav class="navbar navbar-expand-lg">
-      <div class="container-fluid">
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav ms-5 mb-2 mb-lg-0">
-            <li class="nav-item col-1 me-5">
-              <a class="navbar-brand col-1 ms-5" href="index.html">
-                  <picture>
-                      <source media="(min-width:750px)" srcset="./assets/favicon/logo.webp">
-                      <img src="./assets/favicon/logo.webp" alt="Logó" class="w-100">
-                  </picture>
-              </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="index.html">Főoldal</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="films.html">Filmek</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="series.html">Sorozatok</a>
-            </li>
-          </ul>
-          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 profile-menu text-center">
-            <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
-                aria-expanded="false">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16.66%" height="auto" fill="currentColor"
-                  class="bi bi-person-fill" viewBox="0 0 16 16">
-                  <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
-                </svg>
-              </a>
-              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                <li><a class="dropdown-item" href="#"><i class="fas fa-sliders-h fa-fw"></i> Profil</a></li>
-                <li>
-                  <hr class="dropdown-divider">
-                </li>
-                <li><a class="dropdown-item" href="#"><i class="fas fa-sign-out-alt fa-fw"></i>Kijelentkezés</a></li>
-              </ul>
-            </li>
-          </ul>
+    <header class="mb-5">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-5 mb-2 mb-lg-0">
+              <li class="nav-item col-1 me-5">
+                <a class="navbar-brand col-1 ms-5" href="index.html">
+                    <picture>
+                        <source media="(min-width:750px)" srcset="./assets/favicon/logo.webp">
+                        <img src="./assets/favicon/logo.webp" alt="Logó" class="w-100">
+                    </picture>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Főoldal</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="films.html">Filmek</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="series.html">Sorozatok</a>
+              </li>
+            </ul>
+          </div>
         </div>
-      </div>
-    </nav>
-    <div class="container-fluid p-5">
+      </nav>
+    </header>
+    <div class="container-fluid">
       <div class="row">
-        <form class="bg-info-subtle login col-4 mx-auto p-5 border border-info rounded">
+        <form class="card login col-12 col-lg-9 col-xxl-4 mx-auto p-5">
           <div class="form-group">
-            <label for="email-login" class="form-label">E-mail</label>
+            <label for="email-login" class="form-label card-text">E-mail</label>
             <input type="email" required id="email-login" name="email-login" class="form-control">
           </div>
           <div class="form-group">
-            <label for="password-login">Jelszó</label>
+            <label for="password-login" class="card-text">Jelszó</label>
             <input type="password" required name="password-login" id="password-login" class="form-control">
           </div>
           <p class="text-danger error-login"></p>
           <button type="submit" class="btn btn-primary">Bejelentkezés</button>
-          <p>Még nincs fiókod? Regisztrálj <span class="text-primary cursor-pointer to-register">itt</span>.</p>
+          <p class="card-text">Még nincs fiókod? Regisztrálj <span class="text-primary cursor-pointer to-register">itt</span>.</p>
         </form>
   
-        <form class="bg-info-subtle register d-none col-4 mx-auto p-5 border border-info rounded">
+        <form class="bg-info-subtle register d-none col-12 col-lg-9 col-xxl-4 mx-auto p-5 border border-info rounded">
           <div class="form-group">
             <label for="email" class="form-label">E-mail</label>
             <input type="email" required id="email" name="email" class="form-control">
@@ -96,7 +80,7 @@
           <div class="captcha-checkbox-container">
             <input type="checkbox" class="captcha-checkbox" required>
             <p>Nem vagyok robot</p>
-            <img src="./assets/images/captcha_icon.png">
+            <img src="./assets/images/captcha_icon.png" alt="captcha_icon">
           </div>
           <div class="captcha-container d-none">
             <div class="captcha-header">
