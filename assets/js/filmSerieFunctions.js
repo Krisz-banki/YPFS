@@ -65,7 +65,7 @@ function getDetails(id) {
   searchedReviews.forEach((value) => {
       kinalat.innerHTML += 
       `
-      <div class="card mb-3 rounded-5 col-11 mx-auto shadow-none">
+      <div class="card mb-3 rounded-5 col-11 shadow-none">
         <div class="card-body">
           <h4 class="card-title text-start">${value.getName()} nevű felhasználó ${isAdmin()?"("+value.getEmail()+")":""}</h4>
           <p class="card-text">${value.getRating()}/10 -re értékelte</p>
@@ -242,9 +242,15 @@ function editReview(filmId, uid, event) {
   let review = reviews.find((val) => val.getId()==filmId&&val.getUid()==uid);
   let container = event.target.parentElement;
   container.innerHTML = `
-  <input type="number" min="1" max="10" id="rating" name="rating" value="${review.getRating()}" required><br>
-  <textarea id="review" name="review" placeholder="Vélemény" required>${review.getReview()}</textarea>
-  <button class="btn btn-secondary" onclick="updateReview(${filmId}, '${uid}')">Szerkesztés</button>
+  <div class="mb-3 col-4">
+  <label for="rating" class="form-label card-text">Értékelés</label>
+  <input type="number" class="form-control" min="1" max="10" id="rating" name="rating" required>
+  </div>
+  <div class="form-floating mb-3 col-8">
+    <textarea class="form-control" id="review" name="review" placeholder="Vélemény" required></textarea>
+    <label for="review">Vélemény</label>
+  </div>
+  <button class="btn btn-secondary" onclick="${filmId}, '${uid}'">Szerkesztés</button>
   <p class="text-danger err"></p>
   `
 }

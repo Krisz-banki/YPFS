@@ -88,7 +88,7 @@
         </div>
         <span class="col-12 col-lg-9 col-xxl-2"></span>
         <div class="card col-12 col-lg-9 col-xxl-3 mb-3 mx-auto">
-          <div class="card-title h2">
+          <div class="card-title mt-2 h2">
             A fejlesztők ajánlata:
           </div>
           <div class="card-body text-center">
@@ -102,6 +102,20 @@
         <span class="col-12 col-lg-9 col-xxl-2"></span>
       </div>
       <div class="row mb-5 indexKinalatok">
+        <div class="card mb-3 rounded-5 col-6 mx-auto shadow-none">
+          <div class="card-body">
+            <div class="mb-3 col-4">
+              <label for="rating" class="form-label card-text">Értékelés</label>
+              <input type="number" class="form-control" min="1" max="10" id="rating" name="rating" required>
+            </div>
+            <div class="form-floating mb-3 col-8">
+              <textarea class="form-control" id="review" name="review" placeholder="Vélemény" required></textarea>
+              <label for="review">Vélemény</label>
+            </div>
+            <button class="btn btn-secondary">Szerkesztés</button>
+            <p class="text-danger err"></p>
+          </div>
+        </div>
       </div>
     </div>
     <footer class="container-fluid mt-auto">

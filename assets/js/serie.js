@@ -120,12 +120,19 @@ class Serie {
             </div>
         </div>
         ${auth.currentUser ? `
-        <form class="reviewer card col-sm-6 mx-auto">
-            <label for="rating card-title">Értékelés:</label>
-            <input type="number" min="1" max="10" id="rating" name="rating" required><br>
-            <textarea id="review" name="review" placeholder="Vélemény" required></textarea>
-            <button type="submit">Küldés</button>
-            <p class="text-danger err"></p>
+        <form class="reviewer card col-sm-6 mb-3">
+        <div class="card-body">
+        <div class="mb-3 col-4">
+          <label for="rating" class="form-label card-text">Értékelés</label>
+          <input type="number" class="form-control" min="1" max="10" id="rating" name="rating" required>
+        </div>
+        <div class="form-floating mb-3 col-8">
+          <textarea class="form-control" id="review" name="review" placeholder="Vélemény" required></textarea>
+          <label for="review">Vélemény</label>
+        </div>
+        <button class="btn btn-secondary">Szerkesztés</button>
+        <p class="text-danger err"></p>
+      </div>
         </form>
         `: ""}
         `;
